@@ -291,7 +291,7 @@
     if (!site) return;
     activeModalSite = site;
     lastFocusedEl = document.activeElement;
-    modalBadge.textContent = "ILLUSTRATIVE PARCEL BRIEF // " + site.acres + " ACRES";
+    modalBadge.textContent = "ILLUSTRATIVE PARCEL BRIEF";
     modalTitle.textContent = site.name;
     modalBody.innerHTML = `
       <p>${site.summary}</p>
