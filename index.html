@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Effingham County Industrial Development Authority (ECIDA) — Concept Prototype | DynamicDuo LLC</title>
+  <meta name="description" content="Illustrative WCAG 2.1 AA concept prototype prepared by DynamicDuo LLC for the Effingham County Industrial Development Authority (ECIDA), Rincon, Georgia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="prototype-banner" role="region" aria-label="Prototype notice">
+    <div class="container prototype-banner__inner">
+      <p>
+        <strong>Illustrative Concept Prototype</strong> prepared by
+        <a href="https://dynamicduo.io" target="_blank" rel="noopener noreferrer">DynamicDuo LLC</a>
+        for Effingham County Industrial Development Authority (ECIDA). Not an official ECIDA website.
+      </p>
+      <a class="prototype-banner__link" href="https://dynamicduo.io/demos" target="_blank" rel="noopener noreferrer">View All Prototypes &rarr;</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Effingham County Industrial Development Authority Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="6" fill="#0F2537"/>
+            <path d="M8 25H28" stroke="#E5A93C" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M11 25V13L18 9L25 13V25" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M15 25V18H21V25" stroke="#E5A93C" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Effingham County</span>
+          <span class="brand__sub">Industrial Development Authority &bull; Georgia</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <span class="sr-only">Toggle navigation menu</span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#sites">Available Sites</a></li>
+          <li><a href="#logistics">Port &amp; Logistics</a></li>
+          <li><a href="#incentives">Incentives</a></li>
+          <li><a href="#workforce">Workforce</a></li>
+          <li><a href="#news">Newsroom</a></li>
+          <li><a href="#inquiry" class="btn btn--nav">Site Selection RFI</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Savannah Port Corridor &bull; Coastal Georgia</p>
+          <h1>Global Port Access. Industrial Scale. Built for Speed.</h1>
+          <p class="hero__lead">
+            Located just <strong>10 miles from the Port of Savannah’s Garden City Terminal</strong>, Effingham County pairs
+            <strong>8,500+ acres</strong> of rail-served industrial land with Class I freight corridors, a 328,000+ regional workforce,
+            and fast-track local permitting.
+          </p>
+          <div class="hero__actions">
+            <a href="#sites" class="btn btn--primary">Explore Available Sites</a>
+            <a href="#logistics" class="btn btn--secondary">Port Drayage Calculator</a>
+          </div>
+          <dl class="hero__metrics" aria-label="Key Effingham County industrial metrics">
+            <div class="metric">
+              <dt>Industrial Property</dt>
+              <dd>8,500+ Acres</dd>
+            </div>
+            <div class="metric">
+              <dt>Port of Savannah</dt>
+              <dd>10 Miles</dd>
+            </div>
+            <div class="metric">
+              <dt>45-Min Workforce</dt>
+              <dd>328,000+</dd>
+            </div>
+            <div class="metric">
+              <dt>Class I Rail</dt>
+              <dd>CSX &amp; NS</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero__card" aria-label="Quick corridor readiness summary">
+          <div class="card-header-bar">
+            <span class="mono-tag">CORRIDOR BRIEF // GA-EFFINGHAM</span>
+            <span class="status-pill">FTZ #104 Active</span>
+          </div>
+          <h2 class="hero__card-title">Why Site Selectors Shortlist Effingham</h2>
+          <ul class="checklist">
+            <li>
+              <strong>Multiple Port Turns Per Day</strong>
+              <span>Lower drayage costs with industrial parks 10–18 miles from Garden City Terminal.</span>
+            </li>
+            <li>
+              <strong>Dual Class I Rail + I-16 / I-95</strong>
+              <span>Direct CSX and Norfolk Southern intermodal freight linking the Atlantic coast to the Southeast.</span>
+            </li>
+            <li>
+              <strong>100% Freeport &amp; Tax Abatements</strong>
+              <span>Full inventory exemption plus graduated property tax schedules and $2,500/job combined credits.</span>
+            </li>
+            <li>
+              <strong>Staff-Led Fast-Track Permitting</strong>
+              <span>Single point of contact at ECIDA coordinating utilities, zoning, and Georgia Quick Start training.</span>
+            </li>
+          </ul>
+          <div class="hero__card-footer">
+            <a href="#inquiry" class="text-link">Request a confidential site brief &rarr;</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- AVAILABLE SITES & INDUSTRIAL PARKS -->
+    <section id="sites" class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Site Selection Inventory</p>
+            <h2>Available Sites &amp; Industrial Parks</h2>
+            <p class="section-lead">
+              Filter shovel-ready industrial parks and rail-served corridors across Effingham County.
+              <em>Illustrative parcel data shown for prototype demonstration.</em>
+            </p>
+          </div>
+          <div class="results-meta" aria-live="polite" id="siteCount">Showing 6 of 6 sites</div>
+        </div>
+
+        <div class="filter-bar" role="region" aria-label="Filter available sites">
+          <div class="filter-group">
+            <span class="filter-label" id="accessFilterLabel">Corridor Feature</span>
+            <div class="pill-group" role="group" aria-labelledby="accessFilterLabel">
+              <button type="button" class="pill is-active" data-filter-access="all" aria-pressed="true">All Corridors</button>
+              <button type="button" class="pill" data-filter-access="rail" aria-pressed="false">Class I Rail</button>
+              <button type="button" class="pill" data-filter-access="port" aria-pressed="false">Port 15-Min Drayage</button>
+              <button type="button" class="pill" data-filter-access="interstate" aria-pressed="false">I-16 / I-95 Direct</button>
+              <button type="button" class="pill" data-filter-access="pad" aria-pressed="false">Pad-Ready</button>
+            </div>
+          </div>
+
+          <div class="filter-controls-row">
+            <div class="control-field">
+              <label for="minAcres">Minimum Acreage</label>
+              <select id="minAcres">
+                <option value="0">Any acreage</option>
+                <option value="25">25+ acres</option>
+                <option value="100">100+ acres</option>
+                <option value="300">300+ acres</option>
+              </select>
+            </div>
+            <div class="control-field control-field--grow">
+              <label for="siteSearch">Search parks, rail carriers, or utilities</label>
+              <input type="search" id="siteSearch" placeholder="e.g., CSX, Norfolk Southern, Rincon, FTZ, megasite...">
+            </div>
+            <button type="button" class="btn btn--ghost" id="resetFilters">Reset</button>
+          </div>
+        </div>
+
+        <div id="sitesGrid" class="sites-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- PORT OF SAVANNAH & LOGISTICS EXPLORER -->
+    <section id="logistics" class="section section--navy">
+      <div class="container">
+        <div class="section-head section-head--light">
+          <div>
+            <p class="eyebrow eyebrow--amber">Port of Savannah Advantage</p>
+            <h2>Logistics &amp; Drayage Distance Explorer</h2>
+            <p class="section-lead section-lead--light">
+              Select an Effingham County industrial corridor to compare port gate proximity, daily truck turns,
+              interstate access, and Class I rail connectivity.
+            </p>
+          </div>
+        </div>
+
+        <div class="corridor-tabs" role="tablist" aria-label="Effingham County industrial corridors" id="corridorTabs"></div>
+
+        <div class="logistics-grid">
+          <div class="logistics-panel" id="corridorPanel" role="tabpanel" aria-live="polite">
+            <div class="logistics-panel__top">
+              <div>
+                <span class="mono-tag mono-tag--amber" id="corridorCode">CORRIDOR 01</span>
+                <h3 id="corridorName">Rincon / Hwy 21 Port Corridor</h3>
+                <p id="corridorSummary" class="logistics-summary"></p>
+              </div>
+            </div>
+
+            <dl class="logistics-stats">
+              <div class="lstat">
+                <dt>Garden City Terminal</dt>
+                <dd id="statPortMiles">10 mi</dd>
+              </div>
+              <div class="lstat">
+                <dt>Avg. Drayage Time</dt>
+                <dd id="statDrayageTime">16 min</dd>
+              </div>
+              <div class="lstat">
+                <dt>Est. Daily Turns / Driver</dt>
+                <dd id="statTurns">4–5 turns</dd>
+              </div>
+              <div class="lstat">
+                <dt>SAV Int’l Airport</dt>
+                <dd id="statAirport">12 mi</dd>
+              </div>
+              <div class="lstat">
+                <dt>Interstate Access</dt>
+                <dd id="statInterstate">I-95 (6 mi)</dd>
+              </div>
+              <div class="lstat">
+                <dt>Class I Rail</dt>
+                <dd id="statRail">Norfolk Southern</dd>
+              </div>
+            </dl>
+
+            <div class="drayage-callout">
+              <strong>Operational Advantage:</strong>
+              <span id="statAdvantage"></span>
+            </div>
+          </div>
+
+          <div class="corridor-map-card" aria-label="Schematic regional corridor map">
+            <div class="map-card__header">
+              <span class="mono-tag">SCHEMATIC CORRIDOR VIEW</span>
+              <span class="map-legend">Port &bull; Rail &bull; Interstate</span>
+            </div>
+            <svg viewBox="0 0 460 320" class="corridor-svg" role="img" aria-labelledby="mapTitle mapDesc">
+              <title id="mapTitle">Effingham County to Port of Savannah Corridor Schematic</title>
+              <desc id="mapDesc">Schematic diagram showing Hwy 21, I-95, I-16, and CSX/Norfolk Southern rail corridors connecting Effingham County industrial nodes to the Port of Savannah Garden City Terminal and Savannah/Hilton Head International Airport.</desc>
+              <rect x="0" y="0" width="460" height="320" rx="10" fill="#0B1B29"/>
+              <!-- Grid lines -->
+              <g stroke="#183249" stroke-width="1">
+                <line x1="0" y1="64" x2="460" y2="64"/>
+                <line x1="0" y1="128" x2="460" y2="128"/>
+                <line x1="0" y1="192" x2="460" y2="192"/>
+                <line x1="0" y1="256" x2="460" y2="256"/>
+                <line x1="92" y1="0" x2="92" y2="320"/>
+                <line x1="184" y1="0" x2="184" y2="320"/>
+                <line x1="276" y1="0" x2="276" y2="320"/>
+                <line x1="368" y1="0" x2="368" y2="320"/>
+              </g>
+              <!-- Savannah River -->
+              <path d="M360 10 C350 90, 385 160, 415 245 C425 275, 435 298, 445 318" stroke="#1E5278" stroke-width="14" fill="none" stroke-linecap="round"/>
+              <text x="382" y="90" fill="#7FB3D5" font-size="10" font-family="IBM Plex Mono, monospace">SAVANNAH</text>
+              <text x="390" y="103" fill="#7FB3D5" font-size="10" font-family="IBM Plex Mono, monospace">RIVER</text>
+              <!-- Highways & Rail -->
+              <path d="M180 34 L270 140 L330 232" stroke="#E5A93C" stroke-width="3" fill="none" stroke-dasharray="6 4"/>
+              <path d="M40 240 L215 240 L345 258" stroke="#5D9CEC" stroke-width="3.5" fill="none"/>
+              <path d="M250 300 L315 205 L360 155" stroke="#5D9CEC" stroke-width="3.5" fill="none"/>
+              <text x="58" y="232" fill="#9BC4F8" font-size="11" font-family="IBM Plex Mono, monospace">I-16 WEST</text>
+              <text x="275" y="294" fill="#9BC4F8" font-size="11" font-family="IBM Plex Mono, monospace">I-95</text>
+              <text x="200" y="92" fill="#F3C669" font-size="10" font-family="IBM Plex Mono, monospace">HWY 21 / RAIL</text>
+
+              <!-- Port of Savannah Anchor -->
+              <g>
+                <circle cx="355" cy="248" r="10" fill="#E5A93C"/>
+                <circle cx="355" cy="248" r="16" fill="none" stroke="#E5A93C" stroke-opacity="0.45" stroke-width="2"/>
+                <text x="274" y="276" fill="#FFFFFF" font-size="11" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Port of Savannah (GCT)</text>
+              </g>
+              <!-- SAV Airport -->
+              <g>
+                <rect x="274" y="216" width="10" height="10" rx="2" fill="#9BC4F8"/>
+                <text x="204" y="214" fill="#D5E5F5" font-size="10" font-family="IBM Plex Mono, monospace">SAV Airport</text>
+              </g>
+
+              <!-- Corridor Nodes -->
+              <g id="node-rincon" class="map-node is-selected">
+                <circle cx="294" cy="168" r="8" fill="#FFFFFF" stroke="#E5A93C" stroke-width="3"/>
+                <text x="218" y="164" fill="#FFFFFF" font-size="11" font-weight="700">Rincon / Hwy 21</text>
+              </g>
+              <g id="node-i16" class="map-node">
+                <circle cx="176" cy="236" r="7" fill="#1A3A54" stroke="#9BC4F8" stroke-width="2.5"/>
+                <text x="116" y="260" fill="#D5E5F5" font-size="10">I-16 / Old River Rd</text>
+              </g>
+              <g id="node-springfield" class="map-node">
+                <circle cx="218" cy="108" r="7" fill="#1A3A54" stroke="#9BC4F8" stroke-width="2.5"/>
+                <text x="118" y="112" fill="#D5E5F5" font-size="10">Springfield / Central</text>
+              </g>
+              <g id="node-north" class="map-node">
+                <circle cx="182" cy="48" r="7" fill="#1A3A54" stroke="#9BC4F8" stroke-width="2.5"/>
+                <text x="198" y="52" fill="#D5E5F5" font-size="10">North Effingham Rail</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INCENTIVES & FAST-TRACK PERMITTING -->
+    <section id="incentives" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Business Climate &amp; Incentives</p>
+            <h2>Competitive Tax Incentives &amp; Fast-Track Permitting</h2>
+            <p class="section-lead">
+              State and local discretionary incentives are tailored to each qualifying capital investment.
+              Estimate your illustrative 5-year Georgia Job Tax Credit and Port Bonus below.
+            </p>
+          </div>
+        </div>
+
+        <div class="incentives-layout">
+          <div class="calculator-card">
+            <span class="mono-tag">INTERACTIVE INCENTIVE ESTIMATOR</span>
+            <h3>5-Year Georgia Job Tax Credit &amp; Port Bonus</h3>
+            <p class="calc-note">
+              Based on published Effingham County &amp; Georgia programs: $1,250/job/year (min. 25 jobs) plus
+              +$1,250/job/year Port Tax Credit Bonus for qualifying port-traffic growth.
+            </p>
+
+            <div class="calc-field">
+              <div class="calc-label-row">
+                <label for="jobCountRange">Planned Full-Time Jobs Created</label>
+                <output id="jobCountOutput" for="jobCountRange" class="mono-value">100 jobs</output>
+              </div>
+              <input type="range" id="jobCountRange" min="25" max="500" step="5" value="100">
+              <div class="range-ticks" aria-hidden="true">
+                <span>25 (Min.)</span>
+                <span>150</span>
+                <span>300</span>
+                <span>500</span>
+              </div>
+            </div>
+
+            <div class="calc-checks">
+              <label class="checkbox-row">
+                <input type="checkbox" id="portBonusCheck" checked>
+                <span>Include <strong>Port Tax Credit Bonus</strong> (+$1,250/job/yr for increasing Port of Savannah volume)</span>
+              </label>
+              <label class="checkbox-row">
+                <input type="checkbox" id="freeportCheck" checked>
+                <span>Qualifying inventory for <strong>100% Freeport Tax Exemption</strong> (raw materials, WIP, out-of-state goods)</span>
+              </label>
+            </div>
+
+            <div class="calc-result" aria-live="polite">
+              <div>
+                <span class="calc-result__label">Illustrative 5-Year Job Tax Credit Total</span>
+                <strong class="calc-result__value" id="creditTotal">$1,250,000</strong>
+              </div>
+              <p class="calc-result__detail" id="creditBreakdown">
+                100 jobs &times; $2,500/job/yr (Base + Port Bonus) &times; 5 years + 100% Freeport inventory exemption.
+              </p>
+            </div>
+            <p class="disclaimer-small">
+              Illustrative estimate only. Final eligibility, abatement schedules, and discretionary grants are determined on a case-by-case basis by ECIDA and the State of Georgia.
+            </p>
+          </div>
+
+          <div class="incentive-columns">
+            <article class="info-card">
+              <h3>Local Effingham County Incentives</h3>
+              <ul class="bullet-list">
+                <li><strong>100% Freeport Tax Exemption:</strong> Raw materials, work-in-process, and finished goods destined outside Georgia.</li>
+                <li><strong>Graduated Property Tax Abatements:</strong> Custom multi-year schedules for real and personal property taxes.</li>
+                <li><strong>Industrial Revenue Bonds (IRB):</strong> Tax-exempt and taxable conduit financing options.</li>
+                <li><strong>Discounted Authority Land:</strong> Competitive pricing on ECIDA-owned industrial park parcels.</li>
+                <li><strong>Expedited Permitting Assistance:</strong> Coordinated county plan review and utility engineering.</li>
+              </ul>
+            </article>
+
+            <article class="info-card">
+              <h3>State &amp; Federal Programs</h3>
+              <ul class="bullet-list">
+                <li><strong>Georgia Job Tax Credits:</strong> $1,250 per net new job created for five years (25-job threshold).</li>
+                <li><strong>Port Tax Credit Bonus:</strong> Additional $1,250/job/year for projects increasing Georgia Ports traffic.</li>
+                <li><strong>Foreign Trade Zone (FTZ) #104:</strong> Duty deferral, reduction, and streamlined customs procedures.</li>
+                <li><strong>Georgia Quick Start:</strong> Nationally ranked, customized workforce training at no cost to qualifying companies.</li>
+                <li><strong>Discretionary Grants:</strong> Infrastructure and site-prep grant support for qualifying investments.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKFORCE -->
+    <section id="workforce" class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Regional Talent Pipeline</p>
+            <h2>Workforce Built for Advanced Manufacturing &amp; Logistics</h2>
+            <p class="section-lead">
+              A fast-growing county supported by the greater Savannah metro, coastal universities, technical colleges,
+              and a steady pipeline of transitioning military talent.
+            </p>
+          </div>
+        </div>
+
+        <div class="workforce-grid">
+          <div class="wf-card">
+            <span class="wf-card__num">328,000+</span>
+            <h3>Regional Workforce</h3>
+            <p>Available labor pool within a 45-minute commute shed across the greater Savannah industrial market.</p>
+          </div>
+          <div class="wf-card">
+            <span class="wf-card__num">61.7%</span>
+            <h3>Prime Working Age</h3>
+            <p>Effingham residents between ages 18–64, complemented by 26.5% ages 17 and younger for future pipeline stability.</p>
+          </div>
+          <div class="wf-card">
+            <span class="wf-card__num">4,000+</span>
+            <h3>Veterans Exiting Annually</h3>
+            <p>3,700+ veteran residents locally and 4,000+ transitioning service members annually with logistics and technical skills.</p>
+          </div>
+          <div class="wf-card">
+            <span class="wf-card__num">62,000+</span>
+            <h3>Higher-Ed Enrollment</h3>
+            <p>34% of county adults hold a post-secondary degree or higher, backed by Georgia Southern, Savannah Tech, and Quick Start.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS & PRESS ROOM -->
+    <section id="news" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">News &amp; Announcements</p>
+            <h2>ECIDA Newsroom</h2>
+            <p class="section-lead">Recent milestones across Effingham County’s industrial, infrastructure, and community partnerships.</p>
+          </div>
+          <div class="pill-group" role="group" aria-label="Filter news by category" id="newsFilters">
+            <button type="button" class="pill is-active" data-news-cat="all" aria-pressed="true">All News</button>
+            <button type="button" class="pill" data-news-cat="growth" aria-pressed="false">Economic Growth</button>
+            <button type="button" class="pill" data-news-cat="community" aria-pressed="false">Community</button>
+            <button type="button" class="pill" data-news-cat="infrastructure" aria-pressed="false">Infrastructure</button>
+          </div>
+        </div>
+
+        <div class="news-grid" id="newsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SITE SELECTION INQUIRY -->
+    <section id="inquiry" class="section section--surface">
+      <div class="container inquiry-grid">
+        <div class="inquiry-info">
+          <p class="eyebrow">Confidential Project Intake</p>
+          <h2>Start a Site-Selection Conversation</h2>
+          <p>
+            Share your acreage, utility, rail, or workforce requirements. In production, this accessible intake form
+            routes directly to ECIDA’s project team for confidential site packages and permitting timelines.
+          </p>
+
+          <div class="contact-card">
+            <h3>Effingham County Industrial Development Authority</h3>
+            <p>100 Enterprise Drive, Suite 200<br>Rincon, GA 31326</p>
+            <p>P.O. Box 263, Rincon, GA 31326</p>
+            <p><strong>Phone:</strong> <a href="tel:+19123923000">(912) 392-3000</a></p>
+            <p><strong>Prototype Note:</strong> This form demonstrates client-side accessible validation and does not transmit data to ECIDA.</p>
+          </div>
+        </div>
+
+        <form id="rfiForm" class="rfi-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="rfiName">Your Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="rfiName" name="name" required autocomplete="name" placeholder="Jordan Ellis">
+            </div>
+            <div class="form-field">
+              <label for="rfiOrg">Company or Consultancy <span aria-hidden="true">*</span></label>
+              <input type="text" id="rfiOrg" name="org" required autocomplete="organization" placeholder="Coastal Logistics Group">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="rfiEmail">Work Email <span aria-hidden="true">*</span></label>
+              <input type="email" id="rfiEmail" name="email" required autocomplete="email" placeholder="j.ellis@company.com">
+            </div>
+            <div class="form-field">
+              <label for="rfiSector">Project Sector</label>
+              <select id="rfiSector" name="sector">
+                <option value="Manufacturing">Advanced Manufacturing</option>
+                <option value="Logistics">Port Logistics &amp; Distribution</option>
+                <option value="Data & Energy">Data / Energy Infrastructure</option>
+                <option value="Existing Industry">Existing Industry Expansion</option>
+                <option value="Site Consultant">Site Selection Consultant RFI</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="rfiSite">Preferred Industrial Park / Corridor (Optional)</label>
+            <input type="text" id="rfiSite" name="site" placeholder="Select from Available Sites above or enter preferences">
+          </div>
+
+          <div class="form-field">
+            <label for="rfiNotes">Project Requirements (Acreage, Rail, Power, Timeline)</label>
+            <textarea id="rfiNotes" name="notes" rows="4" placeholder="Example: 75–120 acres, Class I rail spur preferred, 15 MW power, Q3 target groundbreaking."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">Submit Concept Inquiry</button>
+          <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Effingham County Industrial Development Authority</p>
+        <p class="footer-meta">100 Enterprise Drive, Suite 200, Rincon, GA 31326 &bull; (912) 392-3000</p>
+      </div>
+      <div class="footer-right">
+        <p class="footer-meta">
+          <strong>Illustrative Concept Prototype</strong> built by
+          <a href="https://dynamicduo.io" target="_blank" rel="noopener noreferrer">DynamicDuo LLC</a>
+          to demonstrate WCAG 2.1 AA civic web architecture and staff-friendly content systems.
+        </p>
+        <p class="footer-meta">
+          <a href="https://dynamicduo.io/demos" target="_blank" rel="noopener noreferrer">Browse All Live Demos</a> &bull;
+          <a href="#top">Back to Top</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ACCESSIBLE SITE DETAIL MODAL -->
+  <div id="siteModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal="true"></div>
+    <div class="modal__dialog" tabindex="-1">
+      <div class="modal__header">
+        <div>
+          <span class="mono-tag" id="modalBadge">PARCEL BRIEF</span>
+          <h2 id="modalTitle">Site Name</h2>
+        </div>
+        <button type="button" class="modal__close" id="closeModalBtn" aria-label="Close site brief">&times;</button>
+      </div>
+      <div class="modal__body" id="modalBody"></div>
+      <div class="modal__footer">
+        <button type="button" class="btn btn--ghost" id="modalCancelBtn">Close</button>
+        <button type="button" class="btn btn--primary" id="modalInquireBtn">Inquire About This Site</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
